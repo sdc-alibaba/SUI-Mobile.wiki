@@ -1,0 +1,14 @@
+Light7与Mobile SUI中的路由解释，根据源码中的路由是以下两种情况，
+1是单页中<div class="page" id="pageID"></div>就是直接嵌在里面
+2是将这个页面放入一个新的页面中，通过ajax加载，但在ajax载入过程中，只读取了body里面的东西。也就是link,script似乎没有得到执行。
+**那问题来了，那我们页面的内容为什么还是要把body以外的东西写好呢，那是为了单独加载的时候页面能够正常工作。**
+ <body>
+	<div class="page " id="page-projectIndex">
+          <script>
+             console.log("executed");//在page里面的脚本会被执行
+          </script>
+        </div>
+         <script>
+             console.log("executed");//在page外的脚本不会被执行
+          </script>
+</body> 
