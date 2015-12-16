@@ -1,0 +1,2 @@
+其中要注意的是：external容易遗漏，由于MSUI/light7会接管没有external属性的链接，所以导致一直提示加载失败。加上external就是普通链接，不经过路由。 
+<a external href="tel:18888888888">18888888888</a>
